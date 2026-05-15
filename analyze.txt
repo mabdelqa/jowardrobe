@@ -1,0 +1,122 @@
+Resolving dependencies...
+Downloading packages...
+  characters 1.4.0 (1.4.1 available)
+  matcher 0.12.17 (0.12.20 available)
+  material_color_utilities 0.11.1 (0.13.0 available)
+  meta 1.17.0 (1.18.2 available)
+  native_toolchain_c 0.17.6 (0.18.0 available)
+  synchronized 3.4.0 (3.4.0+1 available)
+  test_api 0.7.7 (0.7.12 available)
+  vector_math 2.2.0 (2.3.0 available)
+Got dependencies!
+8 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing jowardrobe...                                         
+
+   info • 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre • lib/core/theme/app_theme.dart:13:9 • deprecated_member_use
+   info • 'onBackground' is deprecated and shouldn't be used. Use onSurface instead. This feature was deprecated after v3.18.0-0.1.pre • lib/core/theme/app_theme.dart:18:9 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/core/theme/app_theme.dart:67:35 • deprecated_member_use
+   info • 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre • lib/core/theme/app_theme.dart:83:9 • deprecated_member_use
+   info • 'onBackground' is deprecated and shouldn't be used. Use onSurface instead. This feature was deprecated after v3.18.0-0.1.pre • lib/core/theme/app_theme.dart:88:9 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/core/theme/app_theme.dart:137:35 • deprecated_member_use
+warning • Unused import: '../../widgets/custom_button.dart' • lib/screens/admin/admin_category_management_screen.dart:10:8 • unused_import
+   info • Parameter 'key' could be a super parameter • lib/screens/admin/admin_category_management_screen.dart:14:9 • use_super_parameters
+   info • Unnecessary use of multiple underscores • lib/screens/admin/admin_category_management_screen.dart:181:27 • unnecessary_underscores
+   info • Unnecessary use of multiple underscores • lib/screens/admin/admin_category_management_screen.dart:181:31 • unnecessary_underscores
+   info • Unnecessary use of multiple underscores • lib/screens/admin/admin_category_management_screen.dart:190:27 • unnecessary_underscores
+   info • Unnecessary use of multiple underscores • lib/screens/admin/admin_category_management_screen.dart:190:31 • unnecessary_underscores
+   info • Parameter 'key' could be a super parameter • lib/screens/admin/admin_store_approval_screen.dart:12:9 • use_super_parameters
+   info • Don't use 'BuildContext's across async gaps • lib/screens/admin/admin_store_approval_screen.dart:54:13 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/screens/admin/admin_store_approval_screen.dart:85:13 • use_build_context_synchronously
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/screens/admin/admin_store_approval_screen.dart:124:21 • deprecated_member_use
+   info • 'surfaceVariant' is deprecated and shouldn't be used. Use surfaceContainerHighest instead. This feature was deprecated after v3.18.0-0.1.pre • lib/screens/admin/admin_store_approval_screen.dart:203:66 • deprecated_member_use
+   info • Unnecessary use of multiple underscores • lib/screens/admin/admin_store_approval_screen.dart:240:37 • unnecessary_underscores
+   info • Unnecessary use of multiple underscores • lib/screens/admin/admin_store_approval_screen.dart:240:41 • unnecessary_underscores
+   info • Parameter 'key' could be a super parameter • lib/screens/auth/forgot_password_screen.dart:9:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/screens/auth/login_screen.dart:11:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/screens/auth/register_screen.dart:9:9 • use_super_parameters
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/screens/auth/register_screen.dart:142:17 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/screens/dashboards/admin_dashboard_screen.dart:17:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/screens/dashboards/admin_user_management_screen.dart:13:9 • use_super_parameters
+warning • Dead code • lib/screens/dashboards/admin_user_management_screen.dart:201:67 • dead_code
+warning • The left operand can't be null, so the right operand is never executed • lib/screens/dashboards/admin_user_management_screen.dart:201:70 • dead_null_aware_expression
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/screens/dashboards/admin_user_management_screen.dart:209:19 • deprecated_member_use
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/screens/dashboards/admin_user_management_screen.dart:225:19 • deprecated_member_use
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/screens/dashboards/admin_user_management_screen.dart:275:21 • deprecated_member_use
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/screens/dashboards/admin_user_management_screen.dart:294:21 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/screens/dashboards/customer_home_placeholder.dart:6:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/screens/dashboards/driver_dashboard_placeholder.dart:6:9 • use_super_parameters
+warning • Unused import: 'package:firebase_auth/firebase_auth.dart' • lib/screens/dashboards/store_owner_dashboard_screen.dart:3:8 • unused_import
+warning • Unused import: '../../models/app_user_model.dart' • lib/screens/dashboards/store_owner_dashboard_screen.dart:8:8 • unused_import
+   info • Parameter 'key' could be a super parameter • lib/screens/dashboards/store_owner_dashboard_screen.dart:22:9 • use_super_parameters
+   info • 'surfaceVariant' is deprecated and shouldn't be used. Use surfaceContainerHighest instead. This feature was deprecated after v3.18.0-0.1.pre • lib/screens/dashboards/store_owner_dashboard_screen.dart:186:70 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/screens/dashboards/support_dashboard_placeholder.dart:6:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/screens/splash_screen.dart:16:9 • use_super_parameters
+warning • Unused import: '../../core/constants/app_colors.dart' • lib/screens/store_owner/add_product_screen.dart:11:8 • unused_import
+   info • Parameter 'key' could be a super parameter • lib/screens/store_owner/add_product_screen.dart:14:9 • use_super_parameters
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/screens/store_owner/add_product_screen.dart:210:23 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/screens/store_owner/edit_product_screen.dart:15:9 • use_super_parameters
+   info • Don't use 'BuildContext's across async gaps • lib/screens/store_owner/edit_product_screen.dart:109:30 • use_build_context_synchronously
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/screens/store_owner/edit_product_screen.dart:235:17 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/screens/store_owner/inventory_management_screen.dart:13:9 • use_super_parameters
+   info • The local variable '_controller' starts with an underscore • lib/screens/store_owner/inventory_management_screen.dart:54:11 • no_leading_underscores_for_local_identifiers
+   info • Parameter 'key' could be a super parameter • lib/screens/store_owner/product_management_screen.dart:16:9 • use_super_parameters
+   info • 'surfaceVariant' is deprecated and shouldn't be used. Use surfaceContainerHighest instead. This feature was deprecated after v3.18.0-0.1.pre • lib/screens/store_owner/product_management_screen.dart:196:54 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/screens/store_owner/store_registration_screen.dart:13:9 • use_super_parameters
+   info • Don't invoke 'print' in production code • lib/services/auth_service.dart:72:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/auth_service.dart:84:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/auth_service.dart:93:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/auth_service.dart:102:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/category_service.dart:36:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/category_service.dart:49:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/category_service.dart:59:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/category_service.dart:78:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/category_service.dart:90:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/category_service.dart:102:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/category_service.dart:132:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/product_service.dart:56:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/product_service.dart:66:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/product_service.dart:91:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/product_service.dart:103:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/product_service.dart:115:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/product_service.dart:129:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/product_service.dart:143:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/product_service.dart:156:7 • avoid_print
+   info • Use interpolation to compose strings and values • lib/services/product_service.dart:169:47 • prefer_interpolation_to_compose_strings
+   info • Don't invoke 'print' in production code • lib/services/product_service.dart:173:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/store_service.dart:45:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/store_service.dart:62:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/store_service.dart:74:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/store_service.dart:84:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/store_service.dart:108:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/store_service.dart:121:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/store_service.dart:135:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/store_service.dart:162:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/store_service.dart:175:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/user_service.dart:16:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/user_service.dart:28:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/user_service.dart:40:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/user_service.dart:50:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/user_service.dart:68:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/user_service.dart:80:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/user_service.dart:90:7 • avoid_print
+   info • Parameter 'key' could be a super parameter • lib/widgets/app_bottom_nav.dart:8:9 • use_super_parameters
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/app_bottom_nav.dart:22:68 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/widgets/custom_button.dart:10:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/widgets/custom_text_field.dart:16:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/widgets/dashboard_stat_card.dart:9:9 • use_super_parameters
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/dashboard_stat_card.dart:38:64 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/widgets/empty_state_widget.dart:10:9 • use_super_parameters
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/empty_state_widget.dart:50:66 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/widgets/error_state_widget.dart:8:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/widgets/loading_widget.dart:6:9 • use_super_parameters
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/loading_widget.dart:20:64 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/widgets/order_card.dart:11:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/widgets/product_card.dart:11:9 • use_super_parameters
+   info • Unnecessary use of multiple underscores • lib/widgets/product_card.dart:35:43 • unnecessary_underscores
+   info • Unnecessary use of multiple underscores • lib/widgets/product_card.dart:35:47 • unnecessary_underscores
+   info • Parameter 'key' could be a super parameter • lib/widgets/store_card.dart:9:9 • use_super_parameters
+   info • Unnecessary use of multiple underscores • lib/widgets/store_card.dart:26:39 • unnecessary_underscores
+   info • Parameter 'key' could be a super parameter • lib/widgets/support_request_card.dart:10:9 • use_super_parameters
+   info • 'surfaceVariant' is deprecated and shouldn't be used. Use surfaceContainerHighest instead. This feature was deprecated after v3.18.0-0.1.pre • lib/widgets/support_request_card.dart:38:58 • deprecated_member_use
+

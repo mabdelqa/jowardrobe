@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1007867222654",
+    "project_id": "jowardrobe-ca26d",
+    "storage_bucket": "jowardrobe-ca26d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1007867222654:android:1a6acff3323f20dbc8162f",
+        "android_client_info": {
+          "package_name": "com.example.jowardrobe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2CSRoW5CEWpNm3S0mh0qkB8_gvlmb_qI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
